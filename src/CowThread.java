@@ -11,7 +11,7 @@ public class CowThread extends Thread {
         this.compounds = compounds;
     }
     private void randomSleep() throws InterruptedException {
-        Thread.sleep(random.nextInt(1000));
+        Thread.sleep((random.nextInt(9) + 2) * 1000);
     }
     @Override
     public void run() {
